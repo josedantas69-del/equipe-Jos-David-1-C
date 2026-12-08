@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(245, 245, 245);
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .painel {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    max-width: 950px;
+    margin: 0 auto;
+    background-color: #f6f5f6;
+    border: 2px solid #9220d0;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  
+  .menu {
+    background-color: #e9d5f5;
+    padding: 25px;
+    text-align: center;
+  }
+  
+  .foto {
+    width: 100px;
+    height: 100px;
+    margin: 15px auto;
+    border: 3px solid #8b4ea9;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .menu h3 {
+    margin-bottom: 5px;
+  }
+  
+  .menu p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
+  progress {
+    width: 100%;
+    height: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .plano {
+    padding: 25px;
+  }
+  
+  details {
+    border: 2px solid #943fa8;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  summary {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #d7ade9;
+    cursor: pointer;
+  }
+  
+  label {
+    display: block;
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+  
+  input:checked + span {
+    text-decoration: line-through;
+    color: rgb(177, 76, 198);
+  }
+  
+  span {
+    margin-left: 8px;
+  }
+  
+  @media (max-width: 700px) {
+    .painel {
+      grid-template-columns: 1fr;
+    }
+  }
+  
